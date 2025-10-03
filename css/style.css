@@ -1,0 +1,17 @@
+body {
+    background-color: rgb(104, 0, 0);
+}
+
+h1{
+    color:rgb(230, 21, 21) ;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 8vh;
+}
+
+/* Selector especial para seleccionar culaqueir elemneto que tenga una clase que contenga la plabra col  */
+
+div[class*="col"] {
+    padding: 2rem 3rem;
+    background-color: rgb(230, 21, 21);
+    border: 5px rgb(104, 0, 0) solid;
+}
